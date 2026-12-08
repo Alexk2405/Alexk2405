@@ -13,9 +13,9 @@
 
 - 🧑🏻‍💻 Computer Science Courses: **Programming Language Concepts, Data Structures, Computer Architecture, Systems Programming, Foundations of Computing, Systems Programming**
 
-- 📄 Know about my experiences: [https://docs.google.com/document/d/1pXzhhe8-DWD7_wZF6mdFqs6WvTjeO83lUnWSAf_h2v4/edit?usp=sharing](https://docs.google.com/document/d/1pXzhhe8-DWD7_wZF6mdFqs6WvTjeO83lUnWSAf_h2v4/edit?usp=sharing)
+- 📄 Know about my experiences: [https://docs.google.com/document/d/135Khmt5Fd0bGb5Zy5H4LtAjVnufZ7qU3DpcS6c9TzW0/edit?usp=drivesdk]
 
-- ⚡ Fun fact **I like turtles**
+- ⚡ Fun fact **Darius main 💪**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
